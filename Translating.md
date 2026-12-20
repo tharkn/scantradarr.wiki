@@ -11,7 +11,8 @@ file, such as an expired Claude sign-in, it pauses until you resume it.
 
 ## Redrawing pages
 
-After an update that changes the lettering, select translated files on the series page and choose **Redraw**. Their pages
+After an update that changes the lettering, on the series page choose the brush button on a file, **Redraw all**, or select some
+translated files and choose **Redraw**. Their pages
 are lettered again from the original with the saved translation and your corrections. Claude is not used, so this also
 runs while the queue waits for your plan limit.
 
