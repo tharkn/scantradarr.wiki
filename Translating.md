@@ -1,8 +1,18 @@
 ## Library and queue
 
 The library shows your series, their volumes and chapters, and which are translated. Select files and add them to the
-queue: they are translated one at a time, under **Activity**. Stopping a file keeps the pages already done, and a
+queue: they are translated under **Activity**, one at a time unless you raise *Files at the same time* in Settings (see below). Stopping a file keeps the pages already done, and a
 stopped translation picks up where it was.
+
+**Files at the same time** (Settings, General, from 1 to 4; `parallel` in `config.yaml`) lets the queue translate several files
+together, each in its own process. It doesn't make a file cheaper: every file uses your Claude plan and the graphics
+memory, so the plan limit comes sooner, and with a small graphics card two files may not fit. Start with 1. Stopping a
+file stops only that one; when the plan limit is reached, no new file starts, and the schedule's daily number of files
+counts the ones running.
+
+Drawing a file again has a worker of its own: it starts at once, also while translations fill all the *Files at the same
+time*, and one file is drawn again at a time. If something else is running, it draws on the processor instead of the
+graphics card, so it is slower.
 
 A file that is already in the right language is hardlinked, not translated. The library itself is never changed.
 

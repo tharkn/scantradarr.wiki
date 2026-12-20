@@ -1,6 +1,6 @@
 ## config.yaml
 
-In `config.yaml`, in the data folder. The app creates it at the first start, and Settings edits the same file. Settings has four pages: General (folders, language, models), Schedule,
+In `config.yaml`, in the data folder. The app creates it at the first start, and Settings edits the same file. Settings has four pages: General (folders, language, models, files at the same time), Schedule,
 Glossary (the [glossary of all series](Glossaries)) and Database:
 
 ```yaml
@@ -9,6 +9,7 @@ translated: "/media/mangas_translated"   # gives /media/mangas_translated_fr/Hel
 language: "fr"
 languages: ["fr", "es"]               # checked in Settings; only fr is supported for now
 models_url: "https://scantradarr.s3.fr-par.scw.cloud"
+parallel: 1                           # files translated at the same time, 1 to 4
 automatic:
   enabled: true
   from: "01:00"
