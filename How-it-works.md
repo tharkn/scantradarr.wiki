@@ -1,5 +1,7 @@
 1. A detector finds the speech bubbles and the text.
-2. The text is read by Apple Vision on a Mac, or RapidOCR on Linux. Claude reads what is unclear.
+2. The text is read by Apple Vision on a Mac, or RapidOCR on Linux, one text box at a time. The neighbouring text boxes
+   and what lies outside the box's own bubble are painted over first, so a neighbour's letters are not read as its own.
+   Claude reads what is unclear.
 3. Claude translates the chapter, following the glossary.
 4. The English is erased (plain fill, or LaMa over drawings) and the translation is lettered in its place.
 
