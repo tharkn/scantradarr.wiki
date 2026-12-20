@@ -1,0 +1,23 @@
+## Library and queue
+
+The library shows your series, their volumes and chapters, and which are translated. Select files and add them to the
+queue: they are translated one at a time, under **Activity**. Stopping a file keeps the pages already done, and a
+stopped translation picks up where it was.
+
+A file that is already in the right language is hardlinked, not translated. The library itself is never changed.
+
+At the limit of your Claude plan, the queue pauses and tries again by itself. After an error that would affect every
+file, such as an expired Claude sign-in, it pauses until you resume it.
+
+## Automatic translation
+
+Off by default. Turned on in Settings, it translates by itself every day between two times, up to a number of files a day, and
+takes one file of each series in turn. You choose the series on their pages, or take all of them and turn some off.
+
+- What you add to the queue yourself goes first, and doesn't count. Nor do files already in the right language.
+- Every other file uses your Claude plan. At its limit, the queue waits and tries again until the end time.
+- After the end time no new file starts, but the current one is finished.
+- A file that failed is not tried again until you ask. One you stop is left alone until the next day.
+- Files that changed in the last 10 minutes wait: they may still be being copied.
+
+The times are those of the server: in a container, set `TZ`, for example `TZ=Europe/Paris`.
