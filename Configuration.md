@@ -1,11 +1,13 @@
 ## config.yaml
 
-In `config.yaml`, in the data folder. The app creates it at the first start, and its Settings screen edits the same file:
+In `config.yaml`, in the data folder. The app creates it at the first start, and Settings edits the same file. Settings has four pages: General (folders, language, models), Schedule,
+Glossary (the [glossary of all series](Glossaries)) and Database:
 
 ```yaml
 library: "/media/Mangas"
 translated: "/media/mangas_translated"   # gives /media/mangas_translated_fr/Hell Mode
 language: "fr"
+languages: ["fr", "es"]               # checked in Settings; only fr is supported for now
 models_url: "https://scantradarr.s3.fr-par.scw.cloud"
 automatic:
   enabled: true
@@ -18,6 +20,10 @@ series:                             # only those with their own choices
     language: fr
     automatic: true
 ```
+
+`languages` lists the languages you want. Only French is supported for now: the others (Spanish, Portuguese, Italian,
+German and more) can be checked and are kept for later, but nothing is translated into them. `language` is the default
+and must be a checked one.
 
 A change made in the app is written at once and keeps your comments. After editing the file by hand, restart the app.
 The app adds the language code and the series to `translated`, and creates the folders that are missing. Files already

@@ -23,7 +23,7 @@ On the command line: `python translate.py --redraw`, with the same file and `-o`
 
 ## Automatic translation
 
-Off by default. Turned on in Settings, it translates by itself every day between two times, up to a number of files a day, and
+Off by default. Turned on in Settings, on the **Schedule** page, it translates by itself every day between two times, up to a number of files a day, and
 takes one file of each series in turn. You choose the series on their pages, or take all of them and turn some off.
 
 - What you add to the queue yourself goes first, and doesn't count. Nor do files already in the right language.

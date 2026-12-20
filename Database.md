@@ -1,7 +1,7 @@
 The queue, the glossaries and the translations are in a database. There is nothing to set up: by default it is a SQLite
 file, `scantradarr.db` in the data folder.
 
-To use PostgreSQL (tested with 16), create an empty database and its user, then fill in Database in the Settings screen. The
+To use PostgreSQL (tested with 16), create an empty database and its user, then fill in the **Database** page of Settings. The
 app tests the connection before it switches. Or add this to `config.yaml` and restart the app:
 
 ```yaml
