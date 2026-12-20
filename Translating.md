@@ -16,8 +16,8 @@ translated files and choose **Redraw**. Their pages
 are lettered again from the original with the saved translation and your corrections. Claude is not used, so this also
 runs while the queue waits for your plan limit.
 
-Redrawing a file starts its [To check](Review-and-corrections) list over: lines that don't fit are found again, and what
-you marked **It's fine** comes back.
+Redrawing a file checks again which lines don't fit, so those and the lines left in English are back on the
+[To check](Review-and-corrections) list, even if you had marked them **It's fine**. Glossary checks are not touched.
 
 On the command line: `python translate.py --redraw`, with the same file and `-o` as for the translation.
 
