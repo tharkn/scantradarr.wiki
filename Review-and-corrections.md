@@ -12,6 +12,8 @@ The page lists what needs your eyes, with a count in the menu:
 ## Review
 
 Original and translated pages side by side, with the text of every line. The left and right arrow keys turn the pages.
+With a mouse, a magnifier follows the pointer and shows the same spot, enlarged, on both pages. The **Zoom** button turns it
+off, and remembers your choice.
 Change what you want, then **Save and redraw page**. Every line has:
 
 - **Leave in English**.
