@@ -9,6 +9,17 @@ A file that is already in the right language is hardlinked, not translated. The 
 At the limit of your Claude plan, the queue pauses and tries again by itself. After an error that would affect every
 file, such as an expired Claude sign-in, it pauses until you resume it.
 
+## Redrawing pages
+
+After an update that changes the lettering, select translated files on the series page and choose **Redraw**. Their pages
+are lettered again from the original with the saved translation and your corrections. Claude is not used, so this also
+runs while the queue waits for your plan limit.
+
+Redrawing a file starts its [To check](Review-and-corrections) list over: lines that don't fit are found again, and what
+you marked **It's fine** comes back.
+
+On the command line: `python translate.py --redraw`, with the same file and `-o` as for the translation.
+
 ## Automatic translation
 
 Off by default. Turned on in Settings, it translates by itself every day between two times, up to a number of files a day, and
