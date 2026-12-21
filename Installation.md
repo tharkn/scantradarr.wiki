@@ -10,7 +10,8 @@
 
 Images are on `ghcr.io/tharkn/scantradarr` (amd64). Take the version of the
 [latest release](https://github.com/tharkn/scantradarr/releases/latest), not `latest`: a version never changes, and
-going back is choosing the one before.
+going back is choosing the one before. The bottom of the sidebar shows
+the version that is running (on a computer, not on a phone).
 
     docker run -d --name scantradarr --gpus all -p 8000:8000 \
       --user 1000:1000 \
