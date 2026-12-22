@@ -6,7 +6,8 @@ stopped translation picks up where it was.
 
 **Files at the same time** (Settings, General, from 1 to 4; `parallel` in `config.yaml`) lets the queue translate several files
 together, each in its own process. It doesn't make a file cheaper: every file uses your Claude plan and the graphics
-memory, so the plan limit comes sooner, and with a small graphics card two files may not fit. Start with 1. Stopping a
+memory, so the plan limit comes sooner, and with a small graphics card what has no room left there is done on the
+processor, more slowly. Start with 1. Stopping a
 file stops only that one; when the plan limit is reached, no new file starts, and the schedule's daily number of files
 counts the ones running.
 
