@@ -9,7 +9,7 @@ translated: correct those in [Review](Review-and-corrections).
 
 ## Glossary of all series
 
-For what holds everywhere, such as honorifics, game words or how you want sound effects handled, open **Settings**, then
+For what holds everywhere, such as honorifics or game words, open **Settings**, then
 **Glossary**. It has the same terms, tu or vous pairs and style notes, for each language.
 
 Every translation follows it together with the glossary of its series:

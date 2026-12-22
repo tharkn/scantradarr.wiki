@@ -17,6 +17,9 @@ graphics card, so it is slower.
 
 A file that is already in the right language is hardlinked, not translated. The library itself is never changed.
 
+Sound effects drawn as part of the art are left as they are. To translate one anyway, untick **Leave in English** on
+its line in [Review](Review-and-corrections).
+
 At the limit of your Claude plan, the queue pauses and tries again by itself. After an error that would affect every
 file, such as an expired Claude sign-in, it pauses until you resume it.
 
