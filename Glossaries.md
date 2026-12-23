@@ -7,6 +7,9 @@ One per series folder and per language, edited on the series page. It holds:
 Claude follows the glossary, and adds to it as it translates. Changing it doesn't touch files that are already
 translated: correct those in [Review](Review-and-corrections).
 
+To save plan usage, Claude only gets the terms the text mentions: one uncommon word of a term is enough, so a term
+still comes along when the scan misreads its other words. The style notes and who says tu or vous always go.
+
 ## Glossary of all series
 
 For what holds everywhere, such as honorifics or game words, open **Settings**, then
