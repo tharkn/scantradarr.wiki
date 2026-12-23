@@ -25,7 +25,9 @@ Change what you want, then **Save and redraw page**. Every line has:
   other text on the page shares, as in prose pages, and justified when its full lines also end together;
   everything else is centred. Choose *Centred*, *Left* or *Justified* to change it for one line. On a page of
   prose, each paragraph is read and lettered on its own, where it was, all in one size; a paragraph may run on to
-  the right margin and into the space below it when the translation is longer.
+  the right margin and into the space below it when the translation is longer. Text the original sets in small
+  letters, like the prose of a bonus story or a game window, keeps them and is lettered in a book face, Roboto
+  Condensed; text in capitals, as in most bubbles, stays in capitals.
 - **Translate again**: write a note if you like ("Ten is the number here") and choose **Ask Claude**. It is open already
   on lines that differ from the glossary. The answer fills the text, and is only used when you save. It uses your plan.
 
