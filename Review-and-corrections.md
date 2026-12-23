@@ -20,7 +20,7 @@ Change what you want, then **Save and redraw page**. Every line has:
 - **Smaller lettering**: a fifth smaller, or for a line that was too long, as small as it needs, down to 8 px instead of 13. On pages wider than 1150 px, these sizes grow in proportion; a double page counts as one page of its height.
 - **Text direction**: letter it vertically, reading upwards or downwards, like text that was vertical in the original.
   **Letters one under the other** keeps each letter upright and stacks them from top to bottom, for a word written
-  down a narrow strip.
+  down a narrow strip. Marks that follow each other, like ?!, stay together on one line.
 - **Translate again**: write a note if you like ("Ten is the number here") and choose **Ask Claude**. It is open already
   on lines that differ from the glossary. The answer fills the text, and is only used when you save. It uses your plan.
 
